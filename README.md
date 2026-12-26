@@ -4,8 +4,8 @@ An analysis of 7,043 telecom customers using **SQL Server** and **Power BI**. It
 
 ## Dashboard preview
 
-![Overview page](screenshots/overview.png)
-![Why customers leave page](screenshots/why-customers-leave.png)
+overview.png
+why-customers-leave.png
 
 ## Key findings
 
