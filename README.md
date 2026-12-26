@@ -4,9 +4,9 @@ An analysis of 7,043 telecom customers using **SQL Server** and **Power BI**. It
 
 ## Dashboard preview
 
-overview.png
-why-customers-leave.png
+![Overview page](overview.png)
 
+![Why customers leave page](why-customers-leave.png)
 ## Key findings
 
 - **26.5%** of customers churned, costing about **$139K** in monthly revenue (30.5% of the total).
